@@ -242,12 +242,6 @@ L’architecture finale du dépôt reflète une logique de progression scientifi
 
 ---
 
-## Authors / project note
-
-This repository is a personal Kaggle experimentation archive and not an official competition submission package. It is intended to document the modeling process, the architectures tested, the results obtained, and the feature engineering strategy used during the competition.
-
----
-
 ## License
 
 This project is shared for educational and research purposes.
